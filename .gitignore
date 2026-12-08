@@ -1,0 +1,36 @@
+# Environment and virtual environments
+.env
+.env.training
+.venv/
+.venv311/
+venv/
+env/
+
+# Python caches and test artifacts
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.coverage
+htmlcov/
+
+# Logs, databases, and generated output
+logs/
+*.log
+*.db
+*.sqlite
+*.sqlite3
+data/
+innova_workspace/
+build/
+dist/
+*.egg-info/
+
+# Editor and OS files
+.vscode/
+!.vscode/
+.vscode/*
+!.vscode/settings.json
+!.vscode/tasks.json
+.idea/
+.DS_Store
+Thumbs.db

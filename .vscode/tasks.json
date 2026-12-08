@@ -1,0 +1,36 @@
+{
+  "version": "2.0.0",
+  "tasks": [
+    {
+      "label": "INNOVA: Start browser",
+      "type": "shell",
+      "command": ".\\start_innova.bat",
+      "options": {
+        "cwd": "${workspaceFolder}"
+      },
+      "problemMatcher": [],
+      "group": {
+        "kind": "build",
+        "isDefault": true
+      }
+    },
+    {
+      "label": "INNOVA: Developer training",
+      "type": "process",
+      "command": "${workspaceFolder}\\.venv311\\Scripts\\python.exe",
+      "args": [
+        "main.py",
+        "--train"
+      ],
+      "options": {
+        "cwd": "${workspaceFolder}"
+      },
+      "problemMatcher": [],
+      "presentation": {
+        "reveal": "always",
+        "focus": true,
+        "panel": "dedicated"
+      }
+    }
+  ]
+}
